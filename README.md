@@ -1,21 +1,44 @@
-# Cas**ack Quest
+# Cashback Quest
 
-A fun Streamlit app th** calculates how close your cashba** earnings are to funding your nex**free order.
+Cashback Quest is a Streamlit web application that helps users understand how close they are to earning a free order through cashback rewards.
 
-## Live Demo
+This project was developed as a hands-on Streamlit practice project while exploring application design, state management, custom styling, user interactions, and deployment.
 
-https:**cashbackquest.streamlit.app/
+Live App:
+https://cashbackquest.streamlit.app/
 
-## **atures
+## Features
 
-- Cashback progress track**g
-- Future order prediction
-- Sav**gs summary
-- Cashback journey vis**lization
-- Mobile friendly UI
+- Cashback progress tracking
+- Free order prediction
+- Progress milestones
+- Savings summary
+- Cashback journey visualization
+- Mobile-friendly interface
+- Automatic real-time calculations
 
-##**uilt With
+## Built With
 
 - Python
 - Streamlit
-`**
+
+## Purpose
+
+The goal of this project was to practice:
+
+- Building interactive Streamlit applications
+- Using Streamlit session state
+- Creating custom UI with HTML and CSS
+- Designing responsive layouts
+- Deploying applications using Streamlit Community Cloud
+
+## Run Locally
+
+```bash
+pip install streamlit
+streamlit run app.py
+```
+
+## Author
+
+Tharun Keshav Reddy Bommu
