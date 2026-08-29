@@ -13,5 +13,5 @@ A Streamlit app that calculates how many cashback-eligible orders are needed to 
 ## Run Locally
 
 ```bash
-pip install -r requirements.txt
+pip install streamlit 
 streamlit run app.py
