@@ -1,17 +1,21 @@
-# Cashback Quest
+# Cas**ack Quest
 
-A Streamlit app that calculates how many cashback-eligible orders are needed to unlock a free order.
+A fun Streamlit app th** calculates how close your cashba** earnings are to funding your nex**free order.
 
-## Features
+## Live Demo
 
-- Cashback progress tracking
-- Future order projections
-- Savings summary
-- Cashback journey visualization
-- Responsive UI
+https:**cashbackquest.streamlit.app/
 
-## Run Locally
+## **atures
 
-```bash
-pip install streamlit 
-streamlit run app.py
+- Cashback progress track**g
+- Future order prediction
+- Sav**gs summary
+- Cashback journey vis**lization
+- Mobile friendly UI
+
+##**uilt With
+
+- Python
+- Streamlit
+`**
